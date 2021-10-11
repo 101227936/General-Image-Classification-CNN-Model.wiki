@@ -1,3 +1,0 @@
-Open the Google Chrome browser and type the localhost/ICS/ and press “Enter” key. Once it is successful, you will move to the landing page of the web application when you first visit to our web application. Click the “Get Started” or “Sign in/Sign up” button to our login page.
-   * Make sure you have followed and finish all the installation in GitHub README.
-   * The name “ICS” should be the same as you are naming them in GitHub README.
